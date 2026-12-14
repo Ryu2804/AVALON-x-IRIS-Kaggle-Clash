@@ -49,4 +49,3 @@ DATA_DIR=../data/raw FULLRUN_HOME=. jupyter nbconvert --to notebook --execute --
 ```
 
 A full run takes about 2 minutes on the molab GPU. Chronos-2, TimesFM-2.5 and TS-ICL v2 reproduce the original predictions bit for bit; TabICL differs by about 5e-4 relative because its GPU kernels are not deterministic. Section 6 of the notebook prints the difference against the submitted CSVs (6e-5 relative).
-# AVALON-x-IRIS-Kaggle-Clash
